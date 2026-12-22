@@ -2,7 +2,7 @@
 
 
 
-\### Information Systems Engineering Student | Junior IT Support | Data \& Automation
+\### Information Systems Engineering Student | Data \& IT Support | Python
 
 
 
@@ -10,75 +10,73 @@
 
 
 
-I'm an Information Systems Engineering student interested in IT support, data analysis, automation, and cybersecurity.
+I'm an Information Systems Engineering student interested in data analysis, IT support, automation, and cybersecurity.
 
 
 
-I completed a six-month internship in Data and Information Management at SOLCA, where I worked with data-driven business processes and low-code solutions using Microsoft Power Apps, SharePoint, and Power Automate.
+I completed a six-month internship in Data and Information Management at SOLCA, working with business processes, data management, and low-code solutions using Microsoft Power Apps, SharePoint, and Power Automate.
 
 
 
-I'm developing practical projects to strengthen my technical skills and solve real-world problems.
+I also develop personal projects to apply my knowledge in programming, data analysis, machine learning, APIs, and cybersecurity.
 
 
 
-\## 🛠️ Technical Skills
+\## Technical Skills
 
 
 
 \- \*\*Programming:\*\* Python, JavaScript
 
-\- \*\*Data Analysis:\*\* Pandas, Matplotlib
+\- \*\*Data:\*\* Pandas, Matplotlib
 
 \- \*\*Backend:\*\* Node.js, Express, REST APIs
 
-\- \*\*Security:\*\* JWT, TCP port scanning, authentication log analysis
+\- \*\*Machine Learning:\*\* Predictive modeling and anomaly detection
+
+\- \*\*Cybersecurity:\*\* TCP port scanning, file integrity monitoring, log analysis
 
 \- \*\*Tools:\*\* Git, GitHub, Microsoft Power Platform, SharePoint
 
 
 
-\## 🚀 Featured Projects
+\## Featured Projects
 
 
 
-\### Sales Data Analysis
+\- \[Sales Data Analysis](https://github.com/Israel11g/sales-data-analysis)
 
-Exploratory sales data analysis using Python, Pandas, and Matplotlib.
+\- \[Churn Prediction ML](https://github.com/Israel11g/churn-prediction-ml)
 
+\- \[Cybersecurity Toolkit](https://github.com/Israel11g/cybersecurity-toolkit)
 
+\- \[IoT Sensor Anomaly Detection](https://github.com/Israel11g/iot-sensor-anomaly-detection)
 
-\### Task Manager API
+\- \[File Integrity Monitor](https://github.com/Israel11g/file-integrity-monitor)
 
-REST API built with Node.js and Express, featuring JWT authentication and task management.
-
-
-
-\### Cybersecurity Toolkit
-
-Educational Python tools for TCP port scanning, password assessment, and authentication log analysis.
+\- \[Task Manager API](https://github.com/Israel11g/task-manager-api)
 
 
 
-\## 🎯 Professional Interests
+\## Professional Interests
 
 
 
-\- Application Support
+\- Data Analysis and Data Operations
 
-\- IT Technical Support
-
-\- Data Operations
+\- IT and Application Support
 
 \- Business Process Automation
 
 \- Cybersecurity
 
-
-
-\## 📚 Currently Learning
+\- Artificial Intelligence
 
 
 
-Python · SQL · Linux · Networking · Cybersecurity
+\## Currently Learning
+
+
+
+Python · SQL · Linux · Networking · Software Testing
 
